@@ -1,0 +1,37 @@
+[project]
+name = "custom-ascii-art-node"
+description = ""
+version = "1.0.0"
+license = {file = "LICENSE"} 
+# classifiers = [
+#     # For OS-independent nodes (works on all operating systems)
+#     "Operating System :: OS Independent",
+#
+#     # OR for OS-specific nodes, specify the supported systems:
+#     "Operating System :: Microsoft :: Windows",  # Windows specific
+#     "Operating System :: POSIX :: Linux",  # Linux specific
+#     "Operating System :: MacOS",  # macOS specific
+#
+#     # GPU Accelerator support. Pick the ones that are supported by your extension.
+#     "Environment :: GPU :: NVIDIA CUDA",    # NVIDIA CUDA support
+#     "Environment :: GPU :: AMD ROCm",       # AMD ROCm support
+#     "Environment :: GPU :: Intel Arc",      # Intel Arc support
+#     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
+#     "Environment :: GPU :: Apple Metal",    # Apple Metal support
+# ]
+
+dependencies = ["# Core dependencies for Custom ASCII Node", "torch>=1.9.0", "numpy>=1.21.0", "Pillow>=8.3.0", "# Optional dependencies for enhanced functionality", "# matplotlib>=3.3.0  # For advanced font management (optional)", "# opencv-python>=4.5.0  # For additional image processing (optional)"]
+
+[project.urls]
+Repository = "https://github.com/A043-studios/ComfyUI-Custom-ASCII-Art-Node"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/A043-studios/ComfyUI-Custom-ASCII-Art-Node/wiki"
+"Bug Tracker" = "https://github.com/A043-studios/ComfyUI-Custom-ASCII-Art-Node/issues"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-Custom-ASCII-Art-Node"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
